@@ -1,13 +1,13 @@
-# TrioTurn • Arkadaş testi
+# Wheel You Guess? · Arkadaş testi
 
-## [Windows oyununu indir · ZIP · 938 MiB](https://github.com/lastoko/TrioTurn-Playtest/releases/download/v6.1.2/TrioTurn-V6.1.2-Windows-x64.zip)
+## [Windows 6.1.3 oyun paketini indir · ZIP · 940 MiB](https://github.com/lastoko/WheelYouGuess-Playtest/releases/download/v6.1.3/WheelYouGuess-V6.1.3-Windows-x64.zip)
 
-[Sürüm sayfası](https://github.com/lastoko/TrioTurn-Playtest/releases/tag/v6.1.2)
+[Sürüm sayfası](https://github.com/lastoko/WheelYouGuess-Playtest/releases/tag/v6.1.3)
 
 **Windows 10/11 x64 · 2–3 kişi · Türkçe**
 
-1. `TrioTurn-V6.1.2-Windows-x64.zip` dosyasını indir ve klasörün tamamını çıkar. Tüm oyuncular aynı sürümü kullanmalı.
-2. Herkes kendi Steam hesabıyla çevrimiçi olsun ve `TrioTurn.exe` dosyasını açsın. Steam, ortak test kimliği 480 nedeniyle **Spacewar** gösterebilir.
+1. `WheelYouGuess-V6.1.3-Windows-x64.zip` dosyasını indir ve klasörün tamamını çıkar. Tüm oyuncular aynı sürümü kullanmalı.
+2. Herkes kendi Steam hesabıyla çevrimiçi olsun ve `WheelYouGuess.exe` dosyasını açsın. Steam, ortak test kimliği 480 nedeniyle **Spacewar** gösterebilir.
 3. **Özelleştir** ile karakterini hazırla. **Görünümü kaydet** düğmesine basıp Esc ile ana menüye dön. **Stüdyo Provası** ile tek başına da deneyebilirsin. Menüdeki portre sadeleştirilmiş, tüm aksesuarlar maçta görünür.
 4. Bir kişi **Oyna → Steam / İnternet → Arkadaşlar → Oda Kur** yolunu izleyip **Kodu Kopyala** ile kodu gruba iletsin.
 5. Diğerleri Steam oda kodunu yapıştırıp **Katıl** düğmesine bassın. Yalnızca davetle açılan odalarda Steam davetini ana menüde kabul edin. Herkes hazır olunca oda sahibi maçı başlatsın ve maç boyunca bağlı kalsın.
@@ -17,10 +17,11 @@ Sol fareyle pimi çek ve bırak. Sağ fareyle etrafına bak. F2 mikrofon ayarlar
 
 Mikrofon isteğe bağlı. Türkçe komutlar yerel olarak çözümlenir. Canlı yanıt açıkken sesin onaydan önce odadaki diğer oyunculara iletilir. Yalnızca güvendiğin kişilerle oyna.
 
-## 6.1.2 sürümünde neler var?
+## 6.1.3 sürümünde neler var?
 
-- **Klasik sunum** yeni odalarda seçili gelir. Sunucu 3, 5 veya 7 turdan oluşan maçı tanıtır, kategoriyi söyler ve ilk oyuncuyu kürsü rengiyle çağırır. Lobide Kısa veya Sunucusuz da seçebilirsin.
-- Yeni karakterler, renkli isim ve puan panelleri, çark tepkileri, maç arayüzü ve yarışmacılara özel zafer töreni bu pakette.
+- **İlk Hamle** turunda Boşluk tuşuyla zile bas, cevabını yaz ve Enter ile gönder. İlk bilen ana tura başlar. Her maçta bir kez ipucu sabit kalır ve herkes aynı 10 saniyeyi paylaşır. Bazı ipuçları argo çağrışımlar içerir.
+- 16 kategoride 499 ana bulmaca, 190 standart İlk Hamle ve 48 sabit ipucu var. Ana bulmacalar ve sabit ipuçları için geçmiş oda sahibinin bilgisayarında saklanır. Stüdyo Provası bu geçmişi değiştirmez.
+- Kameralar, karakterlerin bakışları, animasyonlar ve menüler güncellendi. Tek başına botlarla da oynayabilirsin.
 - **F2 → Mikrofon Stüdyosu → Süre provası** ile kendi sesini dene. Otomatik dinlemede çözüm sırasında 3 saniyelik sessizlik kaydı bitirir. Daha uzun ara vereceksen bas-konuşu kullan.
 - “Bir ünlü alayım”, “Çözmek istiyorum”, “Pas geçiyorum” veya “Çarkı çevir” diyebilirsin. Harf için bir kelime söyle. “Evet” ya da Enter ile onayla. “Hayır” dediğinde kalan sürede yeniden deneyebilirsin.
 
@@ -36,6 +37,6 @@ Bu Windows paketi dijital olarak imzalanmadı. İki yerel istemciyle test edildi
 
 **ZIP SHA-256**
 
-`788db06011d9503cfbc570d608c0f930f3eb7d05e41e92ad128a200a97b5701a`
+`94eb70ad2a397ab5ca26663fb4a7284d86b3126438ebe2eef58b7640f68308a9`
 
-[Önceki sürüm 6.1.0](https://github.com/lastoko/TrioTurn-Playtest/releases/tag/v6.1.0)
+[Önceki sürüm 6.1.2](https://github.com/lastoko/WheelYouGuess-Playtest/releases/tag/v6.1.2)
