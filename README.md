@@ -1,42 +1,37 @@
 # Wheel You Guess? · Arkadaş testi
 
-## [Windows 6.1.3 oyun paketini indir · ZIP · 940 MiB](https://github.com/lastoko/WheelYouGuess-Playtest/releases/download/v6.1.3/WheelYouGuess-V6.1.3-Windows-x64.zip)
+## [Windows 6.1.4 oyun paketini indir · ZIP · 1035 MiB](https://github.com/lastoko/WheelYouGuess-Playtest/releases/download/v6.1.4/WheelYouGuess-V6.1.4-Windows-x64.zip)
 
-[Sürüm sayfası](https://github.com/lastoko/WheelYouGuess-Playtest/releases/tag/v6.1.3)
+[Sürüm sayfası](https://github.com/lastoko/WheelYouGuess-Playtest/releases/tag/v6.1.4) · Windows 10/11 x64 · 2–3 kişi · Türkçe
 
-**Windows 10/11 x64 · 2–3 kişi · Türkçe**
+Tüm oyuncular ZIP dosyasını yeni bir klasöre çıkarsın ve aynı **6.1.4** sürümünü kullansın. Steam açıkken `WheelYouGuess.exe` dosyasını çalıştırın. Steam test kimliği 480 nedeniyle Spacewar adı görünebilir.
 
-1. `WheelYouGuess-V6.1.3-Windows-x64.zip` dosyasını indir ve klasörün tamamını çıkar. Tüm oyuncular aynı sürümü kullanmalı.
-2. Herkes kendi Steam hesabıyla çevrimiçi olsun ve `WheelYouGuess.exe` dosyasını açsın. Steam, ortak test kimliği 480 nedeniyle **Spacewar** gösterebilir.
-3. **Özelleştir** ile karakterini hazırla. **Görünümü kaydet** düğmesine basıp Esc ile ana menüye dön. **Stüdyo Provası** ile tek başına da deneyebilirsin. Menüdeki portre sadeleştirilmiş, tüm aksesuarlar maçta görünür.
-4. Bir kişi **Oyna → Steam / İnternet → Arkadaşlar → Oda Kur** yolunu izleyip **Kodu Kopyala** ile kodu gruba iletsin.
-5. Diğerleri Steam oda kodunu yapıştırıp **Katıl** düğmesine bassın. Yalnızca davetle açılan odalarda Steam davetini ana menüde kabul edin. Herkes hazır olunca oda sahibi maçı başlatsın ve maç boyunca bağlı kalsın.
+- **Oda kurmak için** Oyna → Oda kur ekranında oda adını, erişimi, parolayı, tur sayısını ve modu seç. Lobide **Kodu kopyala** ile oda kodunu paylaş veya **Davet et** ile Steam arkadaşlarını çağır.
+- **Katılmak için** Oyna → Odaya katıl ekranına kodu ve varsa parolayı gir. Davetle sınırlı odalarda Steam davetini oyun açıkken ana menüde kabul et. Herkes hazır olunca oda sahibi maçı başlatsın ve maç boyunca bağlı kalsın.
+- **Tek başına denemek için** Oyna → Yapay Zekâya Karşı → Maça Başla yolunu izle.
 
-**Kontroller**
-Sol fareyle pimi çek ve bırak. Sağ fareyle etrafına bak. F2 mikrofon ayarlarını, F3 sohbeti, F4 ses paylaşımını açar. V bas-konuş, G mimik çarkı, 1–4 hareketler, Esc maç menüsü.
+## 6.1.4 sürümünde neler var?
 
-Mikrofon isteğe bağlı. Türkçe komutlar yerel olarak çözümlenir. Canlı yanıt açıkken sesin onaydan önce odadaki diğer oyunculara iletilir. Yalnızca güvendiğin kişilerle oyna.
+- **Klasik ve Kaos** modları, özel oda kuralları ve yeni lobi.
+- **Tur sonu kartları** herkesin kazancını ve kasasını gösteriyor. Kazananın tur kazancına 1.000 puanlık bonus dahil. Joker ilk PAS veya İFLAS cezasını iptal ediyor.
+- **Stüdyolar ve efektler** yenilendi. Genel kamera Joker kurtarması ve tur galibiyetinde devreye giriyor.
+- **Profil ve ödüller** bölümünde seviyeni, istatistiklerini ve oyun içi başarımlarını takip edebilirsin. Günlük görevlerden kazandığın jetonlarla markette alışveriş yapabilirsin.
+- **Özelleştir** ekranında üç kombin kaydedebilir, sekiz mimik yuvasını düzenleyebilirsin. Maç sonunda unvanlar ve XP kazanımı gösteriliyor.
 
-## 6.1.3 sürümünde neler var?
+## Kontroller
 
-- **İlk Hamle** turunda Boşluk tuşuyla zile bas, cevabını yaz ve Enter ile gönder. İlk bilen ana tura başlar. Her maçta bir kez ipucu sabit kalır ve herkes aynı 10 saniyeyi paylaşır. Bazı ipuçları argo çağrışımlar içerir.
-- 16 kategoride 499 ana bulmaca, 190 standart İlk Hamle ve 48 sabit ipucu var. Ana bulmacalar ve sabit ipuçları için geçmiş oda sahibinin bilgisayarında saklanır. Stüdyo Provası bu geçmişi değiştirmez.
-- Kameralar, karakterlerin bakışları, animasyonlar ve menüler güncellendi. Tek başına botlarla da oynayabilirsin.
-- **F2 → Mikrofon Stüdyosu → Süre provası** ile kendi sesini dene. Otomatik dinlemede çözüm sırasında 3 saniyelik sessizlik kaydı bitirir. Daha uzun ara vereceksen bas-konuşu kullan.
-- “Bir ünlü alayım”, “Çözmek istiyorum”, “Pas geçiyorum” veya “Çarkı çevir” diyebilirsin. Harf için bir kelime söyle. “Evet” ya da Enter ile onayla. “Hayır” dediğinde kalan sürede yeniden deneyebilirsin.
+**İlk Hamle** sırasında Boşluk tuşuyla zile bas, cevabını yaz ve Enter ile gönder. İlk bilen ana tura başlar. Her maçta bir kez ipucu sabit kalır ve herkes aynı 10 saniyeyi paylaşır. Bazı ipuçları argo çağrışımlar içerir.
 
-| Aşama | Düşünme süresi | Konuşma, işleme ve onay için ortak duraklama hakkı |
-|---|---:|---:|
-| Karar | 18 sn | 4 sn |
-| Harf | 15 sn | 5 sn |
-| Çözüm | 25 sn | 12 sn |
+Sol fareyle çarkın pimini çek ve bırak. Sağ fareyle etrafına bak. G tuşunu basılı tutarak veya sol alttaki simgeye tıklayarak mimik çarkını açabilirsin. 1–4 hızlı hareketlerdir. Esc maç menüsünü açar.
 
-Mikrofon konuşmayı algıladığında sayaç yeşile döner. Yalnızca V tuşuna basılı tutmak süreyi durdurmaz.
+**Mikrofon isteğe bağlı.** F2 mikrofon ayarlarını, F3 basılıyken oda sohbetini, F4 ses paylaşımını açar. Bas-konuş için V tuşunu kullan. Türkçe komutlar yerel olarak çözümlenir. Canlı yanıt açıkken sesin onaydan önce odadaki diğer oyunculara iletilir. Yalnızca güvendiğin kişilerle oyna.
 
-Bu Windows paketi dijital olarak imzalanmadı. İki yerel istemciyle test edildi. İki ayrı Steam hesabıyla internet maçı henüz doğrulanmadı.
+F2 → Mikrofon Stüdyosu → Süre provası ile kendi sesini dene. “Bir ünlü alayım”, “Çözmek istiyorum”, “Pas geçiyorum” veya “Çarkı çevir” diyebilirsin. Harf için bir kelime söyle. “Evet” ya da Enter ile onayla. “Hayır” dediğinde kalan sürede yeniden deneyebilirsin.
 
-**ZIP SHA-256**
+## Paket bilgileri
 
-`94eb70ad2a397ab5ca26663fb4a7284d86b3126438ebe2eef58b7640f68308a9`
+Bu Windows paketi dijital olarak imzalanmadı. İki yerel istemciyle test edildi. Ayrı Steam hesaplarıyla internet maçı henüz doğrulanmadı.
 
-[Önceki sürüm 6.1.2](https://github.com/lastoko/WheelYouGuess-Playtest/releases/tag/v6.1.2)
+**ZIP SHA-256** `1bf5dfd5d0aa1df80c473aa4de0cbaf69829410666b01723b94fc808778c2704`
+
+[Önceki sürüm 6.1.3](https://github.com/lastoko/WheelYouGuess-Playtest/releases/tag/v6.1.3)
